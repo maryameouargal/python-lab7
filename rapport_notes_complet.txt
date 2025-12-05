@@ -1,0 +1,20 @@
+=== Rapport complet des notes ===
+Nombre d'étudiants : 8
+Notes originales : [12, 9, 15, 8, 17, 13, 19, 10]
+Note minimale : 8
+Note maximale : 19
+Étendue (max-min) : 11.0
+Notes bonus (+1) : [13, 10, 16, 9, 18, 14, 20, 11]
+Moyenne initiale : 12.88
+Moyenne bonus : 13.88
+Notes ≥ 12 : [12, 15, 17, 13, 19] (total: 5)
+
+Détails par étudiant :
+  Étudiant 01 -- note  12.0 -> bonus  13.0 (Validé)
+  Étudiant 02 -- note   9.0 -> bonus  10.0 (non validé)
+  Étudiant 03 -- note  15.0 -> bonus  16.0 (Validé)
+  Étudiant 04 -- note   8.0 -> bonus   9.0 (non validé)
+  Étudiant 05 -- note  17.0 -> bonus  18.0 (Validé)
+  Étudiant 06 -- note  13.0 -> bonus  14.0 (Validé)
+  Étudiant 07 -- note  19.0 -> bonus  20.0 (Validé)
+  Étudiant 08 -- note  10.0 -> bonus  11.0 (Rattrapage)
